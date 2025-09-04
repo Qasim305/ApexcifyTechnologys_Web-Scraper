@@ -1,0 +1,6 @@
+https://www.python.org/
+https://www.wikipedia.org/
+https://www.github.com/
+https://www.stackoverflow.com/
+https://www.djangoproject.com/
+
